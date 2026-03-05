@@ -1,0 +1,44 @@
+body {
+  background-color: #42323a;
+  overflow: hidden;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+.save-button {
+  width: 20vh;
+  height: 6vh;
+  font-size: 3vh;
+  font-family: sans-serif;
+  font-weight: bold;
+  background-color: #f9f8ff;
+  color: #000000;
+  border-radius: 999px;
+  border: solid 0.4vh #261f22;
+}
+
+.save-button:hover {
+  cursor: pointer;
+}
+
+.input {
+  background-color: #f9f8ff;
+  border: solid 0.4vh #261f22;
+  width: 25vh;
+  height: 5vh;
+  font-family: sans-serif;
+  font-size: 2vh;
+}
+
+.output {
+  color: white;
+  font-family: sans-serif;
+  font-weight: bold;
+}
